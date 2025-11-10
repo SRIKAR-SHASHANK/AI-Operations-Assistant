@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+plotly
+openai
+gym
+python-dotenv
